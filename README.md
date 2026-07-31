@@ -39,6 +39,15 @@ Olá! Sou **Vinicius Dias**, estudante de **Segurança da Informação** e um gr
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
+---
+
+### 🌐 Entre em Contato
+
+Deseja falar comigo? Aqui estão as melhores opções de contato:
+
+[![Email](https://img.shields.io/badge/Email-viniciusdiasmatos101@proton.me-brightgreen?style=for-the-badge&logo=gmail&logoColor=white)](mailto:viniciusdiasmatos101@proton.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-@viniciusmatos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vinicius-matos-3b16141b2)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-viniciusdiasdematos853-red?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/viniciusdiasdematos853)
 
 ---
 
