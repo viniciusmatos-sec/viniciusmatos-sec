@@ -39,7 +39,6 @@ Olá! Sou **Vinicius Dias**, estudante de **Segurança da Informação** e um gr
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
----
 
 ---
 
